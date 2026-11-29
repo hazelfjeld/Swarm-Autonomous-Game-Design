@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "role": "art-audio",
-  "run_id": "art-audio-20261129T1134Z-77b0d91e",
+  "run_id": null,
   "generation": 137,
-  "acquired_at": "2026-11-29T11:34:55.707Z",
-  "expires_at": "2026-11-29T12:04:55.707Z"
+  "acquired_at": null,
+  "expires_at": null
 }

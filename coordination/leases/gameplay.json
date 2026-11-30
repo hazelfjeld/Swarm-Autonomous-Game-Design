@@ -2,7 +2,7 @@
   "schema_version": 1,
   "role": "gameplay",
   "generation": 146,
-  "run_id": "a8d10d61-c574-4eed-b75b-d25bb7dc9140",
-  "acquired_at": "2026-11-30T00:24:12.000Z",
-  "expires_at": "2026-11-30T00:54:12.000Z"
+  "run_id": null,
+  "acquired_at": null,
+  "expires_at": null
 }

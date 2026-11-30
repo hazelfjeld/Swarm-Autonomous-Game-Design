@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "role": "gameplay",
-  "generation": 147,
-  "run_id": null,
-  "acquired_at": null,
-  "expires_at": null
+  "generation": 148,
+  "run_id": "gameplay-20261130T022001Z-7f9c148",
+  "acquired_at": "2026-11-30T02:20:01.000Z",
+  "expires_at": "2026-11-30T02:50:01.000Z"
 }

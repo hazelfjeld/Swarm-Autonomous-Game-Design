@@ -2,7 +2,7 @@
   "schema_version": 1,
   "role": "director",
   "generation": 234,
-  "run_id": "director-20261130T100216Z-g234",
-  "acquired_at": "2026-11-30T10:02:58.583Z",
-  "expires_at": "2026-11-30T10:32:58.583Z"
+  "run_id": null,
+  "acquired_at": null,
+  "expires_at": null
 }

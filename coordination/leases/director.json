@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "role": "director",
-  "generation": 237,
-  "run_id": null,
-  "acquired_at": null,
-  "expires_at": null
+  "generation": 238,
+  "run_id": "director-20261130-1401-238",
+  "acquired_at": "2026-11-30T14:01:56.830Z",
+  "expires_at": "2026-11-30T14:31:56.830Z"
 }

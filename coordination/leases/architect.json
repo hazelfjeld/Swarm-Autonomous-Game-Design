@@ -2,7 +2,7 @@
   "schema_version": 1,
   "role": "architect",
   "generation": 181,
-  "run_id": "architect-2026-12-01T07:12:38.235Z-g181",
-  "acquired_at": "2026-12-01T07:12:38.235Z",
-  "expires_at": "2026-12-01T07:42:38.235Z"
+  "run_id": null,
+  "acquired_at": null,
+  "expires_at": null
 }

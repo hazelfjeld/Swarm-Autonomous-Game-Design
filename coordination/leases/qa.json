@@ -2,7 +2,7 @@
   "schema_version": 1,
   "role": "qa",
   "generation": 212,
-  "run_id": "qa-2026-12-02T20:43:50.925Z-g212-a71c",
-  "acquired_at": "2026-12-02T20:43:50.925Z",
-  "expires_at": "2026-12-02T21:13:50.925Z"
+  "run_id": null,
+  "acquired_at": null,
+  "expires_at": null
 }

@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "role": "qa",
-  "generation": 234,
-  "run_id": "qa-20261203184405035-g234",
-  "acquired_at": "2026-12-03T18:44:05.035Z",
-  "expires_at": "2026-12-03T19:14:05.035Z"
+  "generation": 235,
+  "run_id": "qa-20261203194255000-g235",
+  "acquired_at": "2026-12-03T19:42:55.000Z",
+  "expires_at": "2026-12-03T20:12:55.000Z"
 }

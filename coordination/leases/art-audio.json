@@ -2,7 +2,7 @@
   "schema_version": 1,
   "role": "art-audio",
   "generation": 241,
-  "run_id": "art-audio-2026-12-03T20:35:33.713Z-bounded-v7-241",
-  "acquired_at": "2026-12-03T20:35:33.713Z",
-  "expires_at": "2026-12-03T21:05:33.713Z"
+  "run_id": null,
+  "acquired_at": null,
+  "expires_at": null
 }
